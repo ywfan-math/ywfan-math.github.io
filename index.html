@@ -290,5 +290,42 @@ At Harvard University:
 <!-- (Last updated: February 2026) -->
 
 </div>
+
+
+
+
+<div style="max-width: 800px; margin: 50px auto;
+            padding: 20px; text-align: center;
+            font-family: Georgia, serif; color: #555;">
+
+    <p id="random-quote" style="font-style: italic;
+                               font-size: 16px;
+                               line-height: 1.7;"></p>
+
+    <p id="quote-author" style="text-align: right;
+                                font-size: 15px;"></p>
+</div>
+
+<script>
+const quotes = [
+    {
+        text: "We are not trying to meet some abstract production quota of definitions, theorems and proofs. The measure of our success is whether what we do enables people to understand and think more clearly and effectively about mathematics.",
+        author: "W. Thurston"
+    },
+    {
+        text: "When you are collecting mushrooms, you only see the mushroom itself. But if you are a mycologist, you know that the real mushroom is in the earth. There’s an enormous thing down there, and you just see the fruit, the body that you eat. In mathematics, the upper part of the mushroom corresponds to theorems that you see. But you don’t see the things which are below, namely problems, conjectures, mistakes, ideas, and so on. You might have several apparently unrelated mushrooms and are unable to see what their connection is unless you know what is behind.",
+        author: "V. I. Arnold"
+    }
+];
+
+const quote = quotes[Math.floor(Math.random() * quotes.length)];
+
+document.getElementById("random-quote").textContent =
+    "“" + quote.text + "”";
+
+document.getElementById("quote-author").textContent =
+    "— " + quote.author;
+</script>
+
 </body>
 </html>
